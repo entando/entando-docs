@@ -38,13 +38,16 @@ Critical CVEs addressed:
 - CVE-2024-53677: Apache Struts flawed file upload logic, affecting struts2-core 2.5.31, CVSS 9.5
 - CVE-2025-66516: Apache Tika critical XXE issue, affecting tika-core 1.28.4, CVSS 9.8
 - CVE-2023-44981: Apache ZooKeeper authorization bypass via user-controlled key, affecting zookeeper 3.6.2, CVSS 9.1
+- CVE-2026-114938: OpenJDK Base64 decoder memory corruption (heap buffer overflow) potentially leading to remote code execution or denial of service, affecting OpenJDK 17.0.6 and later on supported x86-64 processors with AVX-512 VBMI, CVSS 8.1
+- CVE-2026-111497: Google Brotli decoder buffer overflow (out-of-bounds write) potentially leading to sensitive memory disclosure, denial of service or remote code execution, affecting Brotli versions 1.0.3–1.0.9, 1.1.0 and 1.2.0, CVSS 9.2
+
 
 Upgrades and enhancements:
 
 - Upgraded to Java 17
 - Upgraded Spring Framework to 6.2.1
 - Upgraded Struts to 7.0.3
-- Introduced the `HEADLESS_WIDGET_CONFIG` feature flag environment variable (see the [App Engine README](https://github.com/entando/app-engine/blob/v7.5.3/README.md) for details)
+- Introduced the `HEADLESS_WIDGET_CONFIG` feature flag environment variable (see the [App Engine README](https://github.com/entando/app-engine/blob/v7.5.4/README.md) for details)
 
 ### Entando Operator:
 
